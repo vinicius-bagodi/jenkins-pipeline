@@ -7,11 +7,6 @@ pipeline {
         NVD_API_KEY = credentials('nvd-api-key')
     }
     stages {
-        stage("Test Docker"){
-            steps {
-                sh 'docker version'
-            }
-        }
         stage('Clone Repository') {
             steps {
                 git url: 'https://github.com/vinicius-bagodi/Nodejs_MongoDB.git', branch: 'main'
