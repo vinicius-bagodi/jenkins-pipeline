@@ -2,7 +2,7 @@ pipeline {
     agent any
     tools {
         nodejs 'node16'
-        'org.jenkinsci.plugins.docker.commons.tools.DockerTool' '18.09'
+        'org.jenkinsci.plugins.docker.commons.tools.DockerTool' '1.21'
     }
     environment {
         NVD_API_KEY = credentials('nvd-api-key')
